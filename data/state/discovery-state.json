@@ -13681,6 +13681,48 @@
       "firstSeen": "2026-11-22T14:07:24Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#OJDK00003#ps4#1.03#2026-12-16T14:06:59.296Z": {
+      "check": {
+        "checkedAt": "2026-12-16T21:17:22Z",
+        "contentId": "IV0000-OJDK00003_00-ORBISJARRUNNER01",
+        "detail": "prefixo OJDK não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈359 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21599
+        },
+        "name": "Cyrene Launcher",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "OJDK00003",
+        "totalSize": 241631232,
+        "version": "01.03",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-16T21:17:22Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#OPEN00001#ps4#1.01#2024-05-10T18:20:47.000Z": {
       "check": {
         "checkedAt": "2026-11-22T15:38:43Z",
@@ -14171,7 +14213,7 @@
     },
     "pkg-zone#PLFN00000#ps4#2.3.2#2026-11-30T08:58:52.362Z": {
       "check": {
-        "checkedAt": "2026-12-14T14:36:36Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -14326,6 +14368,48 @@
         ]
       },
       "firstSeen": "2026-12-07T08:40:18Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#PLFN00000#ps4#2.5.0#2026-12-16T11:37:02.923Z": {
+      "check": {
+        "checkedAt": "2026-12-16T21:17:22Z",
+        "contentId": "IV0001-PLFN00000_00-PLFN000000100000",
+        "detail": "prefixo PLFN não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈359 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21599
+        },
+        "name": "Playfin",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": true,
+        "stage": "pkg_verificado",
+        "titleId": "PLFN00000",
+        "totalSize": 57081856,
+        "version": "02.05",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-16T21:17:22Z",
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#PLTB00000#ps4#1.2.0#2026-11-21T18:10:49.130Z": {
@@ -14742,6 +14826,48 @@
         ]
       },
       "firstSeen": "2026-12-16T08:44:45Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#PLTB00000#ps4#1.5.1#2026-12-16T18:22:01.564Z": {
+      "check": {
+        "checkedAt": "2026-12-16T21:17:22Z",
+        "contentId": "IV0001-PLTB00000_00-PLTB000000100000",
+        "detail": "prefixo PLTB não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "Playtube",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": true,
+        "stage": "pkg_verificado",
+        "titleId": "PLTB00000",
+        "totalSize": 53870592,
+        "version": "01.05",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-16T21:17:22Z",
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#PLTB00002#ps4#1.3.2#2026-11-30T23:28:48.529Z": {
@@ -15466,7 +15592,7 @@
     },
     "pkg-zone#PSBX00001#ps4#1.9.5#2026-12-14T20:37:10.531Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16115,7 +16241,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.00#2026-05-31T18:45:08.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16148,7 +16274,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.01#2026-06-03T07:30:09.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16181,7 +16307,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.02#2026-07-04T00:15:10.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16214,7 +16340,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.03#2026-07-12T07:30:09.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16247,7 +16373,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.04#2026-08-09T07:00:09.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16280,7 +16406,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.05#2026-09-22T03:45:25.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16313,7 +16439,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.06#2026-09-27T00:30:51.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16346,7 +16472,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.07#2026-10-12T00:30:14.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16379,7 +16505,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.08#2026-10-20T03:00:11.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16412,7 +16538,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.09#2026-11-13T04:45:09.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16445,7 +16571,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.10#2026-11-13T07:15:08.000Z": {
       "check": {
-        "checkedAt": "2026-12-16T08:44:45Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16800,7 +16926,7 @@
     },
     "pkg-zone#SAVV00001#ps4#1.13#2026-12-11T17:33:19.047Z": {
       "check": {
-        "checkedAt": "2026-12-14T14:36:36Z",
+        "checkedAt": "2026-12-16T21:17:22Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16913,6 +17039,48 @@
         ]
       },
       "firstSeen": "2026-12-13T04:44:30Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#SAVV00001#ps4#1.16#2026-12-16T20:50:44.813Z": {
+      "check": {
+        "checkedAt": "2026-12-16T21:17:22Z",
+        "contentId": "IV0000-SAVV00001_00-SAVEVAULT0000000",
+        "detail": "prefixo SAVV não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "SaveVault",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "SAVV00001",
+        "totalSize": 8192000,
+        "version": "1.16",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-16T21:17:22Z",
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#SCUS00000#ps4#1.00#2024-05-10T18:20:59.000Z": {
@@ -18355,6 +18523,48 @@
       "firstSeen": "2026-11-22T14:07:24Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#SSTH00001#ps4#00.12#2026-12-16T18:07:07.023Z": {
+      "check": {
+        "checkedAt": "2026-12-16T21:17:22Z",
+        "contentId": "IV0000-SSTH00001_00-SECRETSTASH00000",
+        "detail": "prefixo SSTH não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "Secret Stash",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "SSTH00001",
+        "totalSize": 9437184,
+        "version": "00.12",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-16T21:17:22Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#STLQ00001#ps4#1.0.45#2026-11-30T03:53:35.227Z": {
       "check": {
         "checkedAt": "2026-11-30T08:46:28Z",
@@ -18629,6 +18839,90 @@
         ]
       },
       "firstSeen": "2026-11-22T14:07:24Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#TPSL00001#ps4#02.10#2026-12-16T14:53:00.619Z": {
+      "check": {
+        "checkedAt": "2026-12-16T21:17:22Z",
+        "contentId": "IV0000-TPSL00001_00-TPSLAUNCHER00001",
+        "detail": "prefixo TPSL não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "TpsLauncher",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "TPSL00001",
+        "totalSize": 734724096,
+        "version": "02.10",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-16T21:17:22Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#TPSL00001#ps4#02.10#2026-12-16T15:03:34.241Z": {
+      "check": {
+        "checkedAt": "2026-12-16T21:17:22Z",
+        "contentId": "IV0000-TPSL00001_00-TPSLAUNCHER00001",
+        "detail": "prefixo TPSL não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "TpsLauncher",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "TPSL00001",
+        "totalSize": 734724096,
+        "version": "02.10",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-16T21:17:22Z",
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#UDAT99998#ps4#2.01#2024-05-10T18:20:55.000Z": {
