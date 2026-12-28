@@ -45,7 +45,7 @@
     },
     "apollo-releases#258999632#311606567": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-APOL00004_00-APOLLO0000000PS4",
         "detail": "prefixo APOL recusado na importação (Gate 2)",
         "finalHost": "release-assets.githubusercontent.com",
@@ -86,7 +86,7 @@
     },
     "apollo-releases#287360361#360177363": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-APOL00004_00-APOLLO0000000PS4",
         "detail": "prefixo APOL recusado na importação (Gate 2)",
         "finalHost": "release-assets.githubusercontent.com",
@@ -127,7 +127,7 @@
     },
     "apollo-releases#313201081#405334055": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-APOL00004_00-APOLLO0000000PS4",
         "detail": "prefixo APOL recusado na importação (Gate 2)",
         "finalHost": "release-assets.githubusercontent.com",
@@ -168,7 +168,7 @@
     },
     "apollo-releases#410919334#648516222": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-APOL00004_00-APOLLO0000000PS4",
         "detail": "prefixo APOL recusado na importação (Gate 2)",
         "finalHost": "release-assets.githubusercontent.com",
@@ -209,7 +209,7 @@
     },
     "apollo-releases#490087874#915872512": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-APOL00004_00-APOLLO0000000PS4",
         "detail": "prefixo APOL recusado na importação (Gate 2)",
         "finalHost": "release-assets.githubusercontent.com",
@@ -250,7 +250,7 @@
     },
     "gh-search#AldySan/ps4_remote_pkg_installer_nextgen#440257560#731137266": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-RPIN00001_00-RPINEXTGEN000000",
         "detail": "prefixo RPIN não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -291,7 +291,7 @@
     },
     "gh-search#AldySan/ps4_remote_pkg_installer_nextgen#451447953#767975095": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-RPIN00001_00-RPINEXTGEN000000",
         "detail": "prefixo RPIN não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -488,7 +488,7 @@
         "warnings": []
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#Loopayeh/pkg-viewer#447989571#757291790": {
       "check": {
@@ -878,7 +878,7 @@
         "warnings": []
       },
       "firstSeen": "2026-12-05T20:44:32Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#Loopayeh/pkg-viewer#470284068#836552931": {
       "check": {
@@ -917,7 +917,7 @@
         "warnings": []
       },
       "firstSeen": "2026-12-05T20:44:32Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#Loopayeh/pkg-viewer#470284068#836552986": {
       "check": {
@@ -956,7 +956,7 @@
         "warnings": []
       },
       "firstSeen": "2026-12-05T20:44:32Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#LowganDev/PlaytubePS4#446090785#751136027": {
       "check": {
@@ -1657,7 +1657,7 @@
     },
     "gh-search#LowganDev/PlaytubePS4#495289578#930699975": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0001-PLTB00000_00-PLTB000000100000",
         "detail": "prefixo PLTB não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -1698,7 +1698,7 @@
     },
     "gh-search#LowganDev/PlaytubePS4#498835399#948506016": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0001-PLTB00000_00-PLTB000000100000",
         "detail": "prefixo PLTB não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -1737,9 +1737,50 @@
       "firstSeen": "2026-12-26T22:10:04Z",
       "lastStage": "pkg_verificado"
     },
+    "gh-search#LowganDev/PlaytubePS4#501326523#960289028": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": "IV0001-PLTB00000_00-PLTB000000100000",
+        "detail": "prefixo PLTB não comprovado no console",
+        "finalHost": "release-assets.githubusercontent.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": "Playtube",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "PLTB00000",
+        "totalSize": 54263808,
+        "version": "01.09",
+        "warnings": [
+          "o link redireciona para release-assets.githubusercontent.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "pkg_verificado"
+    },
     "gh-search#MoHadiShibli/Control4Free#409601254#630470397": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-CFRE00001_00-CONTROL4FREE0000",
         "detail": "prefixo CFRE não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -1780,7 +1821,7 @@
     },
     "gh-search#MoHadiShibli/Control4Free#409601254#630470399": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-CFRE00001_00-CONTROL4FREE0000",
         "detail": "prefixo CFRE não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -1821,7 +1862,7 @@
     },
     "gh-search#MoHadiShibli/Control4Free#420959592#666440689": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-CFRE00001_00-CONTROL4FREE0000",
         "detail": "prefixo CFRE não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -1862,7 +1903,7 @@
     },
     "gh-search#MoHadiShibli/Control4Free#420959592#666440695": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-CFRE00001_00-CONTROL4FREE0000",
         "detail": "prefixo CFRE não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -1903,7 +1944,7 @@
     },
     "gh-search#MoHadiShibli/Control4Free#422384056#670666524": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-CFRE00001_00-CONTROL4FREE0000",
         "detail": "prefixo CFRE não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -1944,7 +1985,7 @@
     },
     "gh-search#MoHadiShibli/Control4Free#422384056#670666525": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-CFRE00001_00-CONTROL4FREE0000",
         "detail": "prefixo CFRE não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -1985,7 +2026,7 @@
     },
     "gh-search#OlusenBg/Omni-Station#494978749#929472562": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-OMNI00001_00-OMNISTATION00000",
         "detail": "prefixo OMNI não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -2026,7 +2067,7 @@
     },
     "gh-search#OlusenBg/Omni-Station#494978749#929472585": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -2065,7 +2106,7 @@
     },
     "gh-search#OlusenBg/Omni-Station#498852885#948590057": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -2104,7 +2145,7 @@
     },
     "gh-search#OlusenBg/Omni-Station#498852885#948590058": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-OMNI00001_00-OMNISTATION00000",
         "detail": "prefixo OMNI não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -2225,9 +2266,552 @@
       "firstSeen": "2026-11-23T07:56:04Z",
       "lastStage": "pkg_verificado"
     },
+    "gh-search#SvenGDK/PS-Multi-Tools#277726278#342331483": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#277726278#342332820": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#277726278#342334432": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#277726278#342335739": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#277726278#342337611": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#280447156#346782819": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "7Z único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 413798732,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#280447156#346784720": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "7Z único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 413879991,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#280447156#346787150": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "7Z único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 361037666,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#280447156#346788676": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "7Z único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 361028469,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#280447156#346790099": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "7Z único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 359332927,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#280447156#346791364": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#280447156#346792896": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#280447156#346794290": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#280447156#346795547": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#499786429#953367674": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 191976709,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#499786429#953368237": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 330611893,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#499786429#953368254": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 148196908,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#499786429#953368801": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 201341663,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#499786429#953454130": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 105831268,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#499786429#953454869": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 81702515,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#499786429#953455403": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 90875346,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
+    "gh-search#SvenGDK/PS-Multi-Tools#499786429#953456057": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "github.com",
+            "release-assets.githubusercontent.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": true,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": null
+        },
+        "name": null,
+        "reason": "ARCHIVE_NOT_INSPECTED",
+        "restricted": false,
+        "stage": "acessivel",
+        "titleId": null,
+        "totalSize": 97868515,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "acessivel"
+    },
     "gh-search#Xyhlo/SSPI#402612768#608208301": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-SRCH00001_00-GAMESEARCH000000",
         "detail": "prefixo SRCH não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -2593,7 +3177,7 @@
     },
     "gh-search#arturofuentes1988/EmuSuNi#465676493#820028272": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-EMSN00001_00-EMUSUNI000000000",
         "detail": "prefixo EMSN não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -2634,7 +3218,7 @@
     },
     "gh-search#asp11edgr/XCloud4#427535067#687611773": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-XCLD00003_00-XCLOUD4PUBLIC000",
         "detail": "prefixo XCLD não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -2675,7 +3259,7 @@
     },
     "gh-search#asp11edgr/XCloud4#427535067#687611776": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -2714,7 +3298,7 @@
     },
     "gh-search#asp11edgr/XCloud4#439673567#729073038": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -2753,7 +3337,7 @@
     },
     "gh-search#asp11edgr/XCloud4#439673567#729073042": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-XCLD00003_00-XCLOUD4PUBLIC000",
         "detail": "prefixo XCLD não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -3075,7 +3659,7 @@
     },
     "gh-search#felipebasurto/caliza#488181511#902006398": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-ZERU00001_00-CALIZA0000000000",
         "detail": "prefixo ZERU não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -3116,7 +3700,7 @@
     },
     "gh-search#felipebasurto/caliza#488181511#902006409": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -3196,7 +3780,7 @@
     },
     "gh-search#iHaiDeeZ/OrbisWeb#463966485#814519229": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-WISP00001_00-WISPBROWSER00000",
         "detail": "prefixo WISP não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -3237,7 +3821,7 @@
     },
     "gh-search#iHaiDeeZ/OrbisWeb#465841143#820706766": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-WISP00001_00-WISPBROWSER00000",
         "detail": "prefixo WISP não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -3278,7 +3862,7 @@
     },
     "gh-search#iHaiDeeZ/OrbisWeb#473000447#847744782": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-WISP00001_00-WISPBROWSER00000",
         "detail": "prefixo WISP não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -4554,7 +5138,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496623179#936834702": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-BREW00084_00-PS4DLMANAGER0000",
         "detail": "prefixo BREW não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -4595,7 +5179,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496623179#936834709": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-BREW00084_00-PS4DLMANAGER0000",
         "detail": "prefixo BREW não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -4636,7 +5220,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496623179#936834755": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -4675,7 +5259,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496623179#936834843": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -4714,7 +5298,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496623179#936834883": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -4753,7 +5337,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496803630#937804952": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-BREW00084_00-PS4DLMANAGER0000",
         "detail": "prefixo BREW não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -4794,7 +5378,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496803630#937804953": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-BREW00084_00-PS4DLMANAGER0000",
         "detail": "prefixo BREW não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -4835,7 +5419,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496803630#937805017": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -4874,7 +5458,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496803630#937805122": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -4913,7 +5497,7 @@
     },
     "gh-search#kelvinries/PS4-Download-Manager#496803630#937805143": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -4952,7 +5536,7 @@
     },
     "gh-search#lastrowcritic/null-store-ps4#447372514#758606916": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-NULL00001_00-NULLSTOR00000000",
         "detail": "prefixo NULL não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -4993,7 +5577,7 @@
     },
     "gh-search#lastrowcritic/null-store-ps4#447372514#758606928": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-NULL00002_00-NULLSTORSERVICE0",
         "detail": "prefixo NULL não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -5034,7 +5618,7 @@
     },
     "gh-search#lastrowcritic/null-store-ps4#458078465#791449978": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-NULL00001_00-NULLSTOR00000000",
         "detail": "prefixo NULL não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -5110,7 +5694,7 @@
         "warnings": []
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#maxton/LibOrbisPkg#26581302#20780024": {
       "check": {
@@ -5149,7 +5733,7 @@
         "warnings": []
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#maxton/LibOrbisPkg#26581302#20780025": {
       "check": {
@@ -5188,7 +5772,7 @@
         "warnings": []
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#maxton/LibOrbisPkg#26581302#20780026": {
       "check": {
@@ -5227,7 +5811,7 @@
         "warnings": []
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#maxton/LibOrbisPkg#26581302#20780027": {
       "check": {
@@ -5266,7 +5850,7 @@
         "warnings": []
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#maxton/LibOrbisPkg#26581302#20780028": {
       "check": {
@@ -5305,7 +5889,7 @@
         "warnings": []
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#maxton/LibOrbisPkg#26581302#20780029": {
       "check": {
@@ -5344,7 +5928,7 @@
         "warnings": []
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#maxton/LibOrbisPkg#26581302#20780030": {
       "check": {
@@ -5383,11 +5967,11 @@
         "warnings": []
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "acessivel"
+      "lastStage": "descoberto"
     },
     "gh-search#nueex/ps-mtp-explorer#421964589#669436832": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-NUEX00001_00-NUEEXMTP00000000",
         "detail": "prefixo NUEX não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -5428,7 +6012,7 @@
     },
     "gh-search#nueex/ps-mtp-explorer#421964589#669440826": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -5467,7 +6051,7 @@
     },
     "gh-search#nueex/ps-mtp-explorer#430122553#696200728": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-NUEX00001_00-NUEEXMTP00000000",
         "detail": "prefixo NUEX não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -5508,7 +6092,7 @@
     },
     "gh-search#nueex/ps-mtp-explorer#453864790#776350355": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-NUEX00001_00-NUEEXMTP00000000",
         "detail": "prefixo NUEX não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -5869,7 +6453,7 @@
     },
     "gh-search#s0liton/RommPS#497669698#942463025": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -5908,7 +6492,7 @@
     },
     "gh-search#s0liton/RommPS#497669698#942463176": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-ROMM00002_00-ROMMSYNCPS400000",
         "detail": "prefixo ROMM não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -5949,7 +6533,7 @@
     },
     "gh-search#s0liton/RommPS#497749882#942898705": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -5988,7 +6572,7 @@
     },
     "gh-search#s0liton/RommPS#497749882#942898786": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-ROMM00002_00-ROMMSYNCPS400000",
         "detail": "prefixo ROMM não comprovado no console",
         "finalHost": "release-assets.githubusercontent.com",
@@ -6066,11 +6650,11 @@
         ]
       },
       "firstSeen": "2026-11-22T15:56:57Z",
-      "lastStage": "pkg_verificado"
+      "lastStage": "descoberto"
     },
     "lightningmods-ps4-store#103659769#167233612": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0002-NPXS39041_00-STOREUPD00000000",
         "detail": "prefixo NPXS recusado na importação (Gate 2)",
         "finalHost": "release-assets.githubusercontent.com",
@@ -6111,7 +6695,7 @@
     },
     "lightningmods-ps4-store#103659769#238357415": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "ZIP único: assinatura ok; a identidade interna só aparece depois de extrair (o SSPI instala ZIP/7z/RAR únicos pelo caminho de download direto)",
         "finalHost": null,
@@ -6150,7 +6734,7 @@
     },
     "lightningmods-ps4-store#103659769#268177439": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0002-NPXS39041_00-STOREUPD00000000",
         "detail": "prefixo NPXS recusado na importação (Gate 2)",
         "finalHost": "release-assets.githubusercontent.com",
@@ -6191,7 +6775,7 @@
     },
     "lightningmods-ps4-store#103659769#268177642": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0002-NPXS39041_00-STOREUPD00000000",
         "detail": "prefixo NPXS recusado na importação (Gate 2)",
         "finalHost": "release-assets.githubusercontent.com",
@@ -6252,7 +6836,7 @@
     },
     "own-contents#9175adc36da1a81dbe354ff94b5500ed55f894b4": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-CUSA95417_00-PS4STOREBRTEST00",
         "detail": "",
         "finalHost": "raw.githubusercontent.com",
@@ -6288,7 +6872,7 @@
     },
     "own-contents#cac7d81c05d22f17d7419743dfb36634cf693282": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-CUSA95417_00-PS4STOREBRTEST00",
         "detail": "CUSA95417: versão 1.02 (PS4StoreBRTest_CUSA95417_v1.02.pkg) é mais nova; só uma versão por ID entra no catálogo",
         "finalHost": "raw.githubusercontent.com",
@@ -6324,7 +6908,7 @@
     },
     "own-contents#fedfa6645b2994d6aa90f9fd375c3da62713c9ee": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-CUSA95417_00-PS4STOREBRTEST00",
         "detail": "CUSA95417: versão 1.02 (PS4StoreBRTest_CUSA95417_v1.02.pkg) é mais nova; só uma versão por ID entra no catálogo",
         "finalHost": "raw.githubusercontent.com",
@@ -6360,7 +6944,7 @@
     },
     "own-rar#224ec742f664b4ed9c5b99d252a1f95baa3b6337": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 11): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6396,7 +6980,7 @@
     },
     "own-rar#567c27c6ac37af86187ea37c7cc9592c13754bea": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 1): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6432,7 +7016,7 @@
     },
     "own-rar#67bc45dd83ba36b0d7cb5d812d27709c208572e8": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 8): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6468,7 +7052,7 @@
     },
     "own-rar#81e8c73f16f7568725e2b0dbb79f9442384ff8f6": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 6): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6504,7 +7088,7 @@
     },
     "own-rar#86ea9b57a8dd2a366f808833f9719a8e98df045f": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 4): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6540,7 +7124,7 @@
     },
     "own-rar#b859579907a16ddfb8cc96ac0e73c56055d1fe4d": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 9): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6576,7 +7160,7 @@
     },
     "own-rar#b8c009aa5610fc8ee410ea2f2cd828dc14f01497": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 2): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6612,7 +7196,7 @@
     },
     "own-rar#c582e22c8be6adee60c85a8ca6e684706d7fa7ee": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 7): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6648,7 +7232,7 @@
     },
     "own-rar#d61ea80b3221b5488fefa331750d190e4ca87005": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 10): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6684,7 +7268,7 @@
     },
     "own-rar#e24605b133a5df14a1c601ee5734521cd9f396b9": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 5): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -6720,7 +7304,7 @@
     },
     "own-rar#eb4523ea87fd2dbf782fa8a6878ba6cfad1718e5": {
       "check": {
-        "checkedAt": "2026-12-28T07:03:21Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "RAR dividido (PS4StoreBRTest_v1.02_rar.part*.rar, volume 3): o SSPI suporta (volumes em ordem), mas a publicação multiparte em catálogo é o Gate 5; usar o caminho de download direto",
         "finalHost": null,
@@ -7661,7 +8245,7 @@
     },
     "pkg-zone#BOMB00001#ps4#1.0.1#2026-11-28T15:44:37.056Z": {
       "check": {
-        "checkedAt": "2026-11-28T20:24:03Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": "IV0000-BOMB00001_00-BOMBSQUADPS40000",
         "detail": "prefixo BOMB não comprovado no console",
         "finalHost": "api.pkg-zone.com",
@@ -7677,7 +8261,7 @@
           "lastModified": false,
           "notes": [
             "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
-            "URL assinada expira em ≈359 min (a estável gera outra)"
+            "URL assinada expira em ≈360 min (a estável gera outra)"
           ],
           "rangeOk": true,
           "redirects": 1,
@@ -7685,7 +8269,7 @@
           "sspiUsable": true,
           "status": 206,
           "temporaryFinalUrl": true,
-          "ttlSeconds": 21599
+          "ttlSeconds": 21600
         },
         "name": "BombSquad",
         "reason": "PREFIX_UNPROVEN",
@@ -10016,6 +10600,52 @@
       },
       "firstSeen": "2026-12-13T04:44:30Z",
       "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#CUSA99517#ps4#1.7.0-ports-beta2#2026-12-28T16:20:55.033Z": {
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
+    "pkg-zone#CUSA99517#ps4#beta2#2026-12-28T14:44:10.679Z": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": "IV0000-CUSA99517_00-WORLDOFPADMAN000",
+        "detail": "Content ID IV0000-CUSA99517_00-WORLDOFPADMAN000 / categoria 'game' tem aparência de conteúdo comercial: fica só na pesquisa; só entra em catálogo com autorização POR ITEM",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "World of Padman for PS4",
+        "reason": "RETAIL_STYLE_ID",
+        "restricted": true,
+        "stage": "compativel_sspi",
+        "titleId": "CUSA99517",
+        "totalSize": 15663104,
+        "version": "01.70",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "compativel_sspi"
     },
     "pkg-zone#CUSA99900#ps4#1.00#2024-05-10T18:19:33.000Z": {
       "check": {
@@ -16711,6 +17341,26 @@
       "firstSeen": "2026-12-23T23:19:46Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#KZMU00001#ps5#2.0#2026-12-28T15:20:49.344Z": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ps5: fora do alvo (PS4); não sondado",
+        "finalHost": null,
+        "kind": null,
+        "link": {},
+        "name": null,
+        "reason": "NOT_PS4",
+        "restricted": false,
+        "stage": "descoberto",
+        "titleId": null,
+        "totalSize": null,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "descoberto"
+    },
     "pkg-zone#LAPY10004#ps4#1.03#2024-05-10T18:20:08.000Z": {
       "check": {
         "checkedAt": "2026-12-25T06:35:25Z",
@@ -19207,6 +19857,48 @@
       "firstSeen": "2026-12-26T22:10:04Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#MCMD00022#ps4#24.2#2026-12-28T15:35:16.134Z": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": "IV0000-MCMD00022_00-MCMODSHUB0000000",
+        "detail": "prefixo MCMD não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "McMods",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "MCMD00022",
+        "totalSize": 135659520,
+        "version": "24.2",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#MEDN00001#ps4#1.00#2024-05-10T18:20:19.000Z": {
       "check": {
         "checkedAt": "2026-12-22T23:23:51Z",
@@ -21241,6 +21933,48 @@
       "firstSeen": "2026-12-25T06:35:25Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#ORBC00001#ps4#01.07#2026-12-28T13:05:55.090Z": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": "IV0000-ORBC00001_00-ORBISCAST0000000",
+        "detail": "prefixo ORBC não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "OrbisCast",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "ORBC00001",
+        "totalSize": 8192000,
+        "version": "01.07",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#OSAB00001#ps4#1.14#2026-12-18T18:44:39.282Z": {
       "check": {
         "checkedAt": "2026-12-18T22:14:40Z",
@@ -21741,7 +22475,7 @@
     },
     "pkg-zone#PLFN00000#ps4#2.3.2#2026-11-30T08:58:52.362Z": {
       "check": {
-        "checkedAt": "2026-12-18T13:06:06Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -22678,6 +23412,48 @@
       "firstSeen": "2026-12-27T06:08:19Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#PLTB00000#ps4#1.9.1#2026-12-28T19:05:47.631Z": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": "IV0001-PLTB00000_00-PLTB000000100000",
+        "detail": "prefixo PLTB não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "Playtube",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": true,
+        "stage": "pkg_verificado",
+        "titleId": "PLTB00000",
+        "totalSize": 54263808,
+        "version": "01.09",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#PLTB00002#ps4#1.3.2#2026-11-30T23:28:48.529Z": {
       "check": {
         "checkedAt": "2026-12-07T08:40:18Z",
@@ -23106,6 +23882,26 @@
         "warnings": []
       },
       "firstSeen": "2026-12-23T23:19:46Z",
+      "lastStage": "descoberto"
+    },
+    "pkg-zone#PPSA44486#ps5#1.00#2026-12-28T20:24:08.235Z": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": null,
+        "detail": "ps5: fora do alvo (PS4); não sondado",
+        "finalHost": null,
+        "kind": null,
+        "link": {},
+        "name": null,
+        "reason": "NOT_PS4",
+        "restricted": false,
+        "stage": "descoberto",
+        "titleId": null,
+        "totalSize": null,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
       "lastStage": "descoberto"
     },
     "pkg-zone#PPSA99707#ps5#1.01#2026-12-21T17:33:09.791Z": {
@@ -24029,6 +24825,48 @@
       "firstSeen": "2026-12-27T06:08:19Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#PSCD00001#ps4#1.6.1#2026-12-28T08:51:00.169Z": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": "IV0001-PSCD00001_00-PSCD000010106100",
+        "detail": "prefixo PSCD não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "PSCordia",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "PSCD00001",
+        "totalSize": 41418752,
+        "version": "01.61",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#PSMF00001#ps4#1.16#2026-12-26T18:45:34.221Z": {
       "check": {
         "checkedAt": "2026-12-26T22:10:04Z",
@@ -24416,6 +25254,48 @@
       "firstSeen": "2026-11-22T14:07:24Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#RAYM00002#ps4#0.8.0-ps4-r1#2026-12-28T13:36:54.998Z": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": "IV0000-RAYM00002_00-RAYMAN2PS4PORT00",
+        "detail": "prefixo RAYM não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "Rayman 2: The Great Escape",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": true,
+        "stage": "pkg_verificado",
+        "titleId": "RAYM00002",
+        "totalSize": 7143424,
+        "version": "01.00",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#RBXL00001#ps4#0.4.4#2026-12-13T11:44:20.203Z": {
       "check": {
         "checkedAt": "2026-12-13T21:59:54Z",
@@ -24771,7 +25651,7 @@
     },
     "pkg-zone#RMTC00001#ps4#1.39#2026-05-03T05:30:09.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -24804,7 +25684,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.00#2026-05-31T18:45:08.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -24837,7 +25717,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.01#2026-06-03T07:30:09.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -24870,7 +25750,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.02#2026-07-04T00:15:10.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -24903,7 +25783,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.03#2026-07-12T07:30:09.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -24936,7 +25816,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.04#2026-08-09T07:00:09.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -24969,7 +25849,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.05#2026-09-22T03:45:25.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25002,7 +25882,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.06#2026-09-27T00:30:51.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25035,7 +25915,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.07#2026-10-12T00:30:14.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25068,7 +25948,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.08#2026-10-20T03:00:11.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25101,7 +25981,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.09#2026-11-13T04:45:09.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25134,7 +26014,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.10#2026-11-13T07:15:08.000Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25167,7 +26047,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.11#2026-11-14T02:36:28.619Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25200,7 +26080,7 @@
     },
     "pkg-zone#RMTC00001#ps4#2.12#2026-11-23T04:55:47.163Z": {
       "check": {
-        "checkedAt": "2026-12-27T06:08:19Z",
+        "checkedAt": "2026-12-28T22:48:24Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25397,6 +26277,48 @@
         ]
       },
       "firstSeen": "2026-12-27T06:08:19Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#RMTC00001#ps4#2.17#2026-12-28T22:20:44.391Z": {
+      "check": {
+        "checkedAt": "2026-12-28T22:48:24Z",
+        "contentId": "IV0001-RMTC00001_00-RMTC000010201700",
+        "detail": "prefixo RMTC não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈359 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21599
+        },
+        "name": "ezRemote Client",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "RMTC00001",
+        "totalSize": 64290816,
+        "version": "02.17",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-28T22:48:24Z",
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#RPCS30010#ps4#0.40#2026-12-22T00:11:31.029Z": {
