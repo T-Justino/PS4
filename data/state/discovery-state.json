@@ -8644,6 +8644,48 @@
       "firstSeen": "2026-11-28T20:24:03Z",
       "lastStage": "descoberto"
     },
+    "pkg-zone#BOMB00001#ps4#1.20#2026-12-30T12:21:39.188Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": "IV0000-BOMB00001_00-BOMBSQUADPS40000",
+        "detail": "prefixo BOMB não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "BombSquad",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": true,
+        "stage": "pkg_verificado",
+        "titleId": "BOMB00001",
+        "totalSize": 594411520,
+        "version": "1.20",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-30T19:47:16Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#BORC00007#ps4#1.00#2024-05-10T18:19:50.000Z": {
       "check": {
         "checkedAt": "2026-12-23T06:20:06Z",
@@ -12095,6 +12137,26 @@
       "firstSeen": "2026-12-30T06:54:59Z",
       "lastStage": "descoberto"
     },
+    "pkg-zone#FAKE99261#ps5#14.0.19#2026-12-30T08:06:12.222Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": null,
+        "detail": "ps5: fora do alvo (PS4); não sondado",
+        "finalHost": null,
+        "kind": null,
+        "link": {},
+        "name": null,
+        "reason": "NOT_PS4",
+        "restricted": false,
+        "stage": "descoberto",
+        "titleId": null,
+        "totalSize": null,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-30T19:47:16Z",
+      "lastStage": "descoberto"
+    },
     "pkg-zone#FAKE99261#ps5#14.0.2#2026-12-24T22:39:01.024Z": {
       "check": {
         "checkedAt": "2026-12-25T06:35:25Z",
@@ -12113,6 +12175,26 @@
         "warnings": []
       },
       "firstSeen": "2026-12-25T06:35:25Z",
+      "lastStage": "descoberto"
+    },
+    "pkg-zone#FAKE99261#ps5#14.0.20#2026-12-30T14:06:04.348Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": null,
+        "detail": "ps5: fora do alvo (PS4); não sondado",
+        "finalHost": null,
+        "kind": null,
+        "link": {},
+        "name": null,
+        "reason": "NOT_PS4",
+        "restricted": false,
+        "stage": "descoberto",
+        "titleId": null,
+        "totalSize": null,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-30T19:47:16Z",
       "lastStage": "descoberto"
     },
     "pkg-zone#FAKE99261#ps5#14.0.3#2026-12-25T22:59:36.747Z": {
@@ -14402,6 +14484,10 @@
       "firstSeen": "2026-12-30T06:54:59Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#FAKE99262#ps4#14.0.19#2026-12-30T08:05:49.688Z": {
+      "firstSeen": "2026-12-30T19:47:16Z",
+      "lastStage": "descoberto"
+    },
     "pkg-zone#FAKE99262#ps4#14.0.2#2026-12-24T19:53:23.737Z": {
       "check": {
         "checkedAt": "2026-12-25T06:35:25Z",
@@ -14442,6 +14528,48 @@
         ]
       },
       "firstSeen": "2026-12-25T06:35:25Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#FAKE99262#ps4#14.0.20#2026-12-30T14:05:50.357Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": "UP9000-FAKE99262_00-PS5UPLOADPLAYPS4",
+        "detail": "prefixo FAKE não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈359 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21599
+        },
+        "name": "PS5Upload Play PS4",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": true,
+        "stage": "pkg_verificado",
+        "titleId": "FAKE99262",
+        "totalSize": 36700160,
+        "version": "14.20",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-30T19:47:16Z",
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#FAKE99262#ps4#14.0.3#2026-12-25T10:35:40.699Z": {
@@ -15325,7 +15453,7 @@
     },
     "pkg-zone#FAKE99264#ps4#14.0.15#2026-12-29T05:35:50.467Z": {
       "check": {
-        "checkedAt": "2026-12-30T06:54:59Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -15480,6 +15608,48 @@
         ]
       },
       "firstSeen": "2026-12-25T06:35:25Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#FAKE99264#ps4#14.0.20#2026-12-30T14:50:50.880Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": "UP9000-FAKE99264_00-PS4UPLOADPLAY000",
+        "detail": "prefixo FAKE não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "PS4Upload Play PS4",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": true,
+        "stage": "pkg_verificado",
+        "titleId": "FAKE99264",
+        "totalSize": 36765696,
+        "version": "14.20",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-30T19:47:16Z",
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#FAKE99264#ps4#14.0.7#2026-12-26T08:22:43.399Z": {
@@ -16115,6 +16285,26 @@
         "warnings": []
       },
       "firstSeen": "2026-12-25T06:35:25Z",
+      "lastStage": "descoberto"
+    },
+    "pkg-zone#FAKE99265#ps5#14.0.20#2026-12-30T14:51:03.393Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": null,
+        "detail": "ps5: fora do alvo (PS4); não sondado",
+        "finalHost": null,
+        "kind": null,
+        "link": {},
+        "name": null,
+        "reason": "NOT_PS4",
+        "restricted": false,
+        "stage": "descoberto",
+        "titleId": null,
+        "totalSize": null,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-30T19:47:16Z",
       "lastStage": "descoberto"
     },
     "pkg-zone#FAKE99265#ps5#14.0.3#2026-12-25T13:35:48.103Z": {
@@ -18112,6 +18302,48 @@
         ]
       },
       "firstSeen": "2026-12-23T23:19:46Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#KZMU00001#ps4#2.0#2026-12-30T13:16:58.538Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": "IV0000-KZMU00001_00-KAZUMUSIC0000000",
+        "detail": "prefixo KZMU não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "unknown",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "JuiceBox",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "KZMU00001",
+        "totalSize": 26869760,
+        "version": "02.00",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-30T19:47:16Z",
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#KZMU00001#ps5#2.0#2026-12-28T15:20:49.344Z": {
@@ -23688,7 +23920,7 @@
         ]
       },
       "firstSeen": "2026-11-30T08:46:28Z",
-      "lastStage": "pkg_verificado"
+      "lastStage": "descoberto"
     },
     "pkg-zone#PLTB00000#ps4#1.2.2#2026-11-30T21:13:54.946Z": {
       "check": {
@@ -25404,7 +25636,7 @@
     },
     "pkg-zone#PSCD00001#ps4#1.1.4#2026-12-23T03:19:36.926Z": {
       "check": {
-        "checkedAt": "2026-12-24T19:00:58Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25437,7 +25669,7 @@
     },
     "pkg-zone#PSCD00001#ps4#1.2.1#2026-12-23T03:49:37.563Z": {
       "check": {
-        "checkedAt": "2026-12-24T19:00:58Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25512,7 +25744,7 @@
     },
     "pkg-zone#PSCD00001#ps4#1.5.1#2026-12-23T17:04:38.466Z": {
       "check": {
-        "checkedAt": "2026-12-24T19:00:58Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -25545,7 +25777,7 @@
     },
     "pkg-zone#PSCD00001#ps4#1.5.2#2026-12-23T18:19:38.622Z": {
       "check": {
-        "checkedAt": "2026-12-24T19:00:58Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -29037,6 +29269,48 @@
       "firstSeen": "2026-11-22T14:07:24Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#SLER00001#ps4#pkg-v1.0.0#2026-12-30T11:05:55.182Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": "IV0000-SLER00001_00-SLERINSTALLER000",
+        "detail": "prefixo SLER não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "PS4 Capture Gallery Web Installer",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": false,
+        "stage": "pkg_verificado",
+        "titleId": "SLER00001",
+        "totalSize": 6619136,
+        "version": "1.20",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-30T19:47:16Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#SLPL00001#ps4#1.0#2026-12-09T11:03:20.208Z": {
       "check": {
         "checkedAt": "2026-12-14T14:36:36Z",
@@ -30412,7 +30686,7 @@
     },
     "pkg-zone#TESS00001#ps4#1.01#2026-12-20T12:01:30.714Z": {
       "check": {
-        "checkedAt": "2026-12-29T07:29:25Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -30445,7 +30719,7 @@
     },
     "pkg-zone#TESS00001#ps4#1.02#2026-12-20T14:19:32.624Z": {
       "check": {
-        "checkedAt": "2026-12-29T07:29:25Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -30478,7 +30752,7 @@
     },
     "pkg-zone#TESS00001#ps4#1.03#2026-12-20T14:49:32.827Z": {
       "check": {
-        "checkedAt": "2026-12-29T07:29:25Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -30511,7 +30785,7 @@
     },
     "pkg-zone#TESS00001#ps4#1.05#2026-12-20T15:04:41.269Z": {
       "check": {
-        "checkedAt": "2026-12-29T07:29:25Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -30586,7 +30860,7 @@
     },
     "pkg-zone#TESS00001#ps4#1.07#2026-12-21T00:49:53.145Z": {
       "check": {
-        "checkedAt": "2026-12-29T07:29:25Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -30703,7 +30977,7 @@
     },
     "pkg-zone#TESS00001#ps4#1.10#2026-12-21T20:34:52.384Z": {
       "check": {
-        "checkedAt": "2026-12-29T07:29:25Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -30820,7 +31094,7 @@
     },
     "pkg-zone#TESS00001#ps4#1.13#2026-12-24T00:34:52.435Z": {
       "check": {
-        "checkedAt": "2026-12-29T07:29:25Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -30937,7 +31211,7 @@
     },
     "pkg-zone#TESS00001#ps4#1.16#2026-12-26T22:21:14.655Z": {
       "check": {
-        "checkedAt": "2026-12-29T07:29:25Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -31054,7 +31328,7 @@
     },
     "pkg-zone#TESS00001#ps4#1.19#2026-12-27T17:06:14.720Z": {
       "check": {
-        "checkedAt": "2026-12-29T07:29:25Z",
+        "checkedAt": "2026-12-30T19:47:16Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -31170,6 +31444,35 @@
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#TESS00001#ps4#1.22#2026-12-29T08:06:12.161Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": null,
+        "detail": "HTTP 403",
+        "finalHost": null,
+        "kind": null,
+        "link": {
+          "chain": [
+            "pkg-zone.com"
+          ],
+          "kind": "acesso-negado",
+          "notes": [
+            "HTTP 403"
+          ],
+          "rangeOk": false,
+          "redirects": 0,
+          "sspiUsable": false,
+          "status": 403,
+          "temporaryFinalUrl": false
+        },
+        "name": null,
+        "reason": "UNREACHABLE",
+        "restricted": false,
+        "stage": "descoberto",
+        "titleId": null,
+        "totalSize": null,
+        "version": null,
+        "warnings": []
+      },
       "firstSeen": "2026-12-29T20:14:03Z",
       "lastStage": "descoberto"
     },
@@ -31255,6 +31558,48 @@
         ]
       },
       "firstSeen": "2026-12-30T06:54:59Z",
+      "lastStage": "pkg_verificado"
+    },
+    "pkg-zone#TESS00001#ps4#1.25#2026-12-30T15:21:10.042Z": {
+      "check": {
+        "checkedAt": "2026-12-30T19:47:16Z",
+        "contentId": "IV0000-TESS00001_00-TESSEL0000000000",
+        "detail": "prefixo TESS não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "Tessel Launcher",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": true,
+        "stage": "pkg_verificado",
+        "titleId": "TESS00001",
+        "totalSize": 252510208,
+        "version": "1.25",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-30T19:47:16Z",
       "lastStage": "pkg_verificado"
     },
     "pkg-zone#TPSL00001#ps4#02.10#2026-12-16T14:53:00.619Z": {
