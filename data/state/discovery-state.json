@@ -13391,7 +13391,7 @@
     },
     "pkg-zone#FAKE99262#ps4#13.1.37#2026-12-14T04:07:02.442Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -13592,7 +13592,7 @@
     },
     "pkg-zone#FAKE99262#ps4#13.1.42#2026-12-18T14:44:14.437Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -13751,7 +13751,7 @@
     },
     "pkg-zone#FAKE99262#ps4#13.1.46#2026-12-19T21:44:12.812Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -13826,7 +13826,7 @@
     },
     "pkg-zone#FAKE99262#ps4#13.1.48#2026-12-20T07:19:30.921Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -13901,7 +13901,7 @@
     },
     "pkg-zone#FAKE99262#ps4#13.1.50#2026-12-21T01:04:31.624Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -14018,7 +14018,7 @@
     },
     "pkg-zone#FAKE99262#ps4#13.1.53#2026-12-22T03:04:32.264Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -14387,7 +14387,7 @@
     },
     "pkg-zone#FAKE99262#ps4#14.0.13#2026-12-28T00:35:54.159Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -14588,7 +14588,7 @@
     },
     "pkg-zone#FAKE99262#ps4#14.0.19#2026-12-30T08:05:49.688Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -14789,7 +14789,7 @@
     },
     "pkg-zone#FAKE99262#ps4#14.0.4#2026-12-25T19:20:40.852Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -14822,7 +14822,7 @@
     },
     "pkg-zone#FAKE99262#ps4#14.0.5#2026-12-25T22:50:40.446Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -14855,7 +14855,7 @@
     },
     "pkg-zone#FAKE99262#ps4#14.0.6#2026-12-26T02:20:53.894Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -14972,7 +14972,7 @@
     },
     "pkg-zone#FAKE99262#ps4#14.0.9#2026-12-26T13:50:53.566Z": {
       "check": {
-        "checkedAt": "2026-12-31T06:57:10Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -15047,7 +15047,7 @@
     },
     "pkg-zone#FAKE99264#ps4#0.0.21#2026-12-14T03:09:33.374Z": {
       "check": {
-        "checkedAt": "2026-12-30T06:54:59Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -15626,7 +15626,7 @@
     },
     "pkg-zone#FAKE99264#ps4#14.0.15#2026-12-29T05:35:50.467Z": {
       "check": {
-        "checkedAt": "2026-12-30T19:47:16Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -15825,6 +15825,48 @@
       "firstSeen": "2026-12-30T19:47:16Z",
       "lastStage": "pkg_verificado"
     },
+    "pkg-zone#FAKE99264#ps4#14.0.21#2026-12-31T07:20:51.364Z": {
+      "check": {
+        "checkedAt": "2026-12-31T20:01:54Z",
+        "contentId": "UP9000-FAKE99264_00-PS4UPLOADPLAY000",
+        "detail": "prefixo FAKE não comprovado no console",
+        "finalHost": "api.pkg-zone.com",
+        "kind": "base",
+        "link": {
+          "chain": [
+            "pkg-zone.com",
+            "api.pkg-zone.com"
+          ],
+          "etag": true,
+          "etagStrong": true,
+          "kind": "redirect",
+          "lastModified": false,
+          "notes": [
+            "redireciona para URL assinada que expira: o SSPI refaz o redirect pela URL estável se ela expirar",
+            "URL assinada expira em ≈360 min (a estável gera outra)"
+          ],
+          "rangeOk": true,
+          "redirects": 1,
+          "singleLane": false,
+          "sspiUsable": true,
+          "status": 206,
+          "temporaryFinalUrl": true,
+          "ttlSeconds": 21600
+        },
+        "name": "PS4Upload Play PS4",
+        "reason": "PREFIX_UNPROVEN",
+        "restricted": true,
+        "stage": "pkg_verificado",
+        "titleId": "FAKE99264",
+        "totalSize": 36765696,
+        "version": "14.21",
+        "warnings": [
+          "o link redireciona para api.pkg-zone.com (URL assinada que expira): comportamento do SSPI nesse redirect não testado"
+        ]
+      },
+      "firstSeen": "2026-12-31T20:01:54Z",
+      "lastStage": "pkg_verificado"
+    },
     "pkg-zone#FAKE99264#ps4#14.0.7#2026-12-26T08:22:43.399Z": {
       "check": {
         "checkedAt": "2026-12-26T13:32:06Z",
@@ -15869,7 +15911,7 @@
     },
     "pkg-zone#FAKE99264#ps4#14.0.8#2026-12-26T16:07:07.309Z": {
       "check": {
-        "checkedAt": "2026-12-30T06:54:59Z",
+        "checkedAt": "2026-12-31T20:01:54Z",
         "contentId": null,
         "detail": "HTTP 403",
         "finalHost": null,
@@ -16478,6 +16520,26 @@
         "warnings": []
       },
       "firstSeen": "2026-12-30T19:47:16Z",
+      "lastStage": "descoberto"
+    },
+    "pkg-zone#FAKE99265#ps5#14.0.21#2026-12-31T07:21:04.033Z": {
+      "check": {
+        "checkedAt": "2026-12-31T20:01:54Z",
+        "contentId": null,
+        "detail": "ps5: fora do alvo (PS4); não sondado",
+        "finalHost": null,
+        "kind": null,
+        "link": {},
+        "name": null,
+        "reason": "NOT_PS4",
+        "restricted": false,
+        "stage": "descoberto",
+        "titleId": null,
+        "totalSize": null,
+        "version": null,
+        "warnings": []
+      },
+      "firstSeen": "2026-12-31T20:01:54Z",
       "lastStage": "descoberto"
     },
     "pkg-zone#FAKE99265#ps5#14.0.3#2026-12-25T13:35:48.103Z": {
